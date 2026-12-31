@@ -1,0 +1,6 @@
+{
+  "name": "Packet Odyssey",
+  "description": "Interactive 3D computer networking tutor with distinct playable roles for data packets, network devices, top-down architecture, and first-person fly-through.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
